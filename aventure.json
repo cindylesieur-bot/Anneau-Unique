@@ -1,0 +1,115 @@
+{
+  "document": {
+    "title": "Les Aventures",
+    "source_file": "aventure.pdf",
+    "language": "fr",
+    "format": "PDF scanné",
+    "page_count": 17,
+    "extraction_method": "OCR Tesseract français",
+    "schema_version": "1.0"
+  },
+  "pages": [
+    {
+      "page_pdf": 1,
+      "text": "L'ANNEAU\nUNIQUE\nFAN\nVA\nLES AVENTURES",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 2,
+      "text": "er\në,\n&\nLA CONSPIRATION\n7*\n‘à LIVRE ROUGE\nme\nà cn\n“4",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 3,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 4,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 5,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 6,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 7,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 8,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 9,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 10,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 11,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 12,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 13,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 14,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 15,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 16,
+      "text": "",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    },
+    {
+      "page_pdf": 17,
+      "text": "art\nFES\n4\nQ\n1Y\n#\n1 Er]\nIT\n(er\nL\\ù\nLT\nne\n=\nde\nFa\nKR 4\na\na\nF\nPod\nAh)\na\nEN\n(#\nPT\n+.\nK\nNi py\nSe”\n(ue page mar\nen cé\nput\na ane Ter\nrc\nde\nLea\ner\ndie",
+      "ocr_status": "extrait_automatiquement",
+      "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    }
+  ]
+}

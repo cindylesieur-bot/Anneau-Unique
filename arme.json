@@ -1,0 +1,196 @@
+{
+  "document": "arme.pdf",
+  "langue": "fr",
+  "type": "catalogue de matériel et cartes de jeu",
+  "source_pages": 8,
+  "note_extraction": "Les scans sont photographiques. Les noms visibles ont été relevés ; plusieurs valeurs chiffrées et descriptions des cartes sont trop petites ou floues pour être transcrites avec fiabilité. Les champs non lisibles sont laissés à null ou signalés.",
+  "equipements": {
+    "armes": [
+      {
+        "nom": "Dague",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Bâton",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Épée courte",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Épée",
+        "categorie": "arme",
+        "source_page": 1,
+        "variantes_visibles": [
+          "Épée"
+        ],
+        "statistiques": null
+      },
+      {
+        "nom": "Épée longue",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Lance courte",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Lance",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Grande lance",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Hache",
+        "categorie": "arme",
+        "source_page": 1,
+        "variantes_visibles": [
+          "Hache"
+        ],
+        "statistiques": null
+      },
+      {
+        "nom": "Gourdin",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Hache à long manche",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Grande hache",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Bigot",
+        "categorie": "arme",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Arc",
+        "categorie": "arme",
+        "source_page": 1,
+        "variantes_visibles": [
+          "Arc",
+          "Grand arc"
+        ],
+        "statistiques": null
+      }
+    ],
+    "protections_et_armures": [
+      {
+        "nom": "Chemise en cuir",
+        "categorie": "armure",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Corselet en cuir",
+        "categorie": "armure",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Bouclier",
+        "categorie": "protection",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Grand bouclier",
+        "categorie": "protection",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Chemise de mailles",
+        "categorie": "armure",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Cotte de mailles",
+        "categorie": "armure",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Casque",
+        "categorie": "protection",
+        "source_page": 1,
+        "statistiques": null
+      },
+      {
+        "nom": "Rondache",
+        "categorie": "protection",
+        "source_page": 1,
+        "statistiques": null
+      }
+    ]
+  },
+  "cartes_de_role_et_de_voyage": [
+    {
+      "nom": "Guide",
+      "fonction_visible": "Chargé de toutes les décisions concernant le trajet, le repos et les provisions.",
+      "source_page": 4
+    },
+    {
+      "nom": "Carte de combat : avancée",
+      "source_page": 4,
+      "description": "Carte de combat ; texte fin partiellement illisible."
+    },
+    {
+      "nom": "Carte de combat : exposée",
+      "source_page": 4,
+      "description": "Carte de combat ; texte fin partiellement illisible."
+    }
+  ],
+  "des": {
+    "description": "Photographies de plusieurs dés à faces numérotées ; certaines faces portent des symboles.",
+    "source_page": 3,
+    "nombre_visible_approximatif": 7,
+    "valeurs_completes": null
+  },
+  "cartes_personnages": {
+    "description": "Cartes illustrées de personnages/nains avec nom et texte descriptif au verso.",
+    "source_page": 8,
+    "noms_non_transcrits": "Les textes sont trop petits et orientés de côté sur le scan pour une lecture sûre."
+  },
+  "cartes_et_plans": {
+    "elements": [
+      {
+        "nom": "Carte régionale de la Comté",
+        "source_page": 6
+      },
+      {
+        "nom": "Carte détaillée des quartiers de la Comté",
+        "source_page": 7
+      }
+    ],
+    "source_page": 6
+  }
+}

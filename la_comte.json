@@ -1,0 +1,286 @@
+{
+  "document": "la compté.pdf",
+  "titre": "L'Anneau Unique — La Comté",
+  "langue": "fr",
+  "type": "supplément de jeu de rôle : cadre régional, lieux, habitants et tables de rencontres",
+  "source_pages": 24,
+  "note_extraction": "Le document est un scan photographique. Cette structure reprend les titres, noms propres et informations lisibles sur les pages. Les paragraphes narratifs et certaines tables sont trop petits pour être retranscrits intégralement sans risque d'erreur.",
+  "histoire": {
+    "sections": [
+      "Une brève histoire de la Comté",
+      "Familles et culture",
+      "La hobbitterie sous les armes",
+      "Histoire des années de la Comté"
+    ],
+    "evenements_et_reperes": [
+      {
+        "repere": "Fondation de la Comté",
+        "description": "Le texte associe la fondation à Marchon et Blancbon ; date exacte à vérifier sur le scan."
+      },
+      {
+        "repere": "Histoire des années de la Comté",
+        "description": "Chronologie historique présentée sous forme de liste."
+      }
+    ],
+    "themes": [
+      "installation des Hobbits dans la Comté",
+      "familles et traditions hobbits",
+      "organisation et défense locale",
+      "relations avec les régions voisines"
+    ]
+  },
+  "geographie": {
+    "quartiers": [
+      "Quartier Ouest",
+      "Quartier Sud",
+      "Quartier Nord",
+      "Quartier Est"
+    ],
+    "elements_naturels": [
+      "Rivière de la Comté",
+      "Forêt de Bindbole",
+      "Landes du Nord",
+      "Champs Verts",
+      "Collines Vertes",
+      "Route de l'Est",
+      "Route de l'Ouest"
+    ],
+    "cartes": [
+      {
+        "nom": "Carte générale de la Comté",
+        "source_page": 6
+      },
+      {
+        "nom": "Carte des quartiers",
+        "source_page": 7
+      },
+      {
+        "nom": "Carte du Quartier Ouest",
+        "source_page": 8
+      },
+      {
+        "nom": "Carte du Quartier Sud",
+        "source_page": 14
+      },
+      {
+        "nom": "Carte du Quartier Nord",
+        "source_page": 15
+      },
+      {
+        "nom": "Carte du Quartier Est",
+        "source_page": 17
+      }
+    ]
+  },
+  "lieux_et_localites": [
+    {
+      "nom": "Bourg de Toaque",
+      "quartier": "Sud"
+    },
+    {
+      "nom": "Longolet",
+      "quartier": "Sud"
+    },
+    {
+      "nom": "Picoin",
+      "quartier": "Nord"
+    },
+    {
+      "nom": "Rockcreux",
+      "quartier": "Nord"
+    },
+    {
+      "nom": "Oatbarton",
+      "quartier": "Nord"
+    },
+    {
+      "nom": "Long Cleeve",
+      "quartier": "Nord"
+    },
+    {
+      "nom": "Blancs Sillons",
+      "quartier": "Est"
+    },
+    {
+      "nom": "Fondtombe",
+      "quartier": "Est"
+    },
+    {
+      "nom": "Lagrnouillère",
+      "quartier": "Est",
+      "orthographe_a_verifier": true
+    },
+    {
+      "nom": "Hobbitebourg",
+      "quartier": "Ouest"
+    },
+    {
+      "nom": "Cul-de-Sac",
+      "quartier": "Ouest"
+    },
+    {
+      "nom": "Par-delà-la-Colline",
+      "quartier": "Ouest"
+    },
+    {
+      "nom": "Petite Cave",
+      "quartier": "Ouest"
+    },
+    {
+      "nom": "Grand-Cave",
+      "quartier": "Ouest"
+    },
+    {
+      "nom": "La Foire Libre",
+      "quartier": "Ouest"
+    },
+    {
+      "nom": "Troc de l'Aiguille",
+      "quartier": "Sud"
+    },
+    {
+      "nom": "Chart-Renêve",
+      "quartier": "Sud",
+      "orthographe_a_verifier": true
+    },
+    {
+      "nom": "Le Carrefour",
+      "quartier": "Sud"
+    },
+    {
+      "nom": "Blanche Source",
+      "quartier": "Sud"
+    },
+    {
+      "nom": "Au Repos du Passereau",
+      "quartier": "Sud"
+    }
+  ],
+  "personnages_et_groupes": [
+    {
+      "nom": "Marchon",
+      "role": "figure historique liée à la fondation",
+      "source_page": 2
+    },
+    {
+      "nom": "Blancbon",
+      "role": "figure historique liée à la fondation",
+      "source_page": 2
+    },
+    {
+      "nom": "Gandalf le Gris",
+      "role": "personnage décrit dans le supplément",
+      "source_page": 5
+    },
+    {
+      "nom": "Garda Bophin",
+      "role": "personnage associé à une intrigue locale",
+      "source_page": 10
+    },
+    {
+      "nom": "Holfast Gamegie",
+      "role": "habitant/personnage local",
+      "source_page": 10
+    },
+    {
+      "nom": "Maire Pott Piedblanc",
+      "role": "maire",
+      "source_page": 12
+    },
+    {
+      "nom": "Hallas le Halbarad",
+      "role": "capitaine des Rôdeurs en charge de la surveillance",
+      "source_page": 15
+    },
+    {
+      "nom": "Rôdeurs du Nord",
+      "role": "groupe",
+      "source_page": 15
+    },
+    {
+      "nom": "Hobbits",
+      "role": "population principale"
+    },
+    {
+      "nom": "Nains",
+      "role": "population rencontrée dans les tables d'événements"
+    },
+    {
+      "nom": "Elfes",
+      "role": "population rencontrée dans les tables d'événements"
+    }
+  ],
+  "tables_de_jeu": [
+    {
+      "nom": "Table des événements de voyage dans la Comté",
+      "source_page": 7,
+      "colonnes_visibles": [
+        "dé du destin",
+        "événement",
+        "description",
+        "points de fatigue selon la saison"
+      ]
+    },
+    {
+      "nom": "Table des rumeurs de la taverne",
+      "source_page": 9,
+      "colonnes_visibles": [
+        "dé du destin",
+        "résultat",
+        "description"
+      ]
+    },
+    {
+      "nom": "Table des rumeurs sur Gandalf",
+      "source_page": 11,
+      "colonnes_visibles": [
+        "dé du destin",
+        "rumeur"
+      ]
+    },
+    {
+      "nom": "Table des rencontres au carrefour",
+      "source_page": 13,
+      "colonnes_visibles": [
+        "dé du destin",
+        "résultat",
+        "description"
+      ]
+    },
+    {
+      "nom": "Table des rencontres au Repos du Passereau",
+      "source_page": 14,
+      "colonnes_visibles": [
+        "dé du destin",
+        "résultat",
+        "description"
+      ]
+    },
+    {
+      "nom": "Table des rencontres dans les landes du Nord",
+      "source_page": 16,
+      "colonnes_visibles": [
+        "dé du destin",
+        "résultat",
+        "description"
+      ]
+    },
+    {
+      "nom": "Table des rencontres sur la Route de l'Est",
+      "source_page": 18,
+      "colonnes_visibles": [
+        "dé du destin",
+        "résultat",
+        "description"
+      ]
+    }
+  ],
+  "themes_et_activites": [
+    "voyage et fatigue",
+    "rumeurs et rencontres",
+    "auberges et tavernes",
+    "vie quotidienne des Hobbits",
+    "exploration des quartiers",
+    "surveillance et dangers dans les landes"
+  ]
+}
