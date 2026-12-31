@@ -2,8 +2,8 @@
   "meta": {
     "title": "L'Anneau Unique - données consolidées",
     "language": "fr",
-    "schema_version": "1.0",
-    "description": "Regroupement des quatre fichiers JSON sources. Les données et structures d'origine sont conservées; les champs OCR restent indicatifs et peuvent comporter des erreurs.",
+    "schema_version": "1.1",
+    "description": "Regroupement des quatre fichiers JSON sources. Les données et structures d'origine sont conservées; les champs OCR restent indicatifs et peuvent comporter des erreurs. Le fichier aventures contient une transcription corrigée du livret.",
     "sources": [
       "anneau_unique.json",
       "arme.json",
@@ -300,116 +300,282 @@
   },
   "aventures": {
     "document": {
-      "title": "Les Aventures",
+      "title": "La Conspiration du Livre Rouge",
+      "subtitle": "Les Aventures",
       "source_file": "aventure.pdf",
       "language": "fr",
-      "format": "PDF scanné",
+      "format": "Livret scanné",
       "page_count": 17,
-      "extraction_method": "OCR Tesseract français",
-      "schema_version": "1.0"
+      "extraction_method": "Transcription corrigée à partir du document source",
+      "schema_version": "1.1"
     },
-    "pages": [
-      {
-        "page_pdf": 1,
-        "text": "L'ANNEAU\nUNIQUE\nFAN\nVA\nLES AVENTURES",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+    "citation_introduction": "C'est alors que nous avons formé notre conspiration; et comme nous étions sérieux aussi et que ce n'était pas une plaisanterie, nous n'avons pas été trop scrupuleux.",
+    "introduction": {
+      "cadre": "Dans un trou vivait un hobbit.",
+      "saison": "Troisième Age, aux alentours de l'an 2960, soit l'an 1360 selon le Comput de la Comté.",
+      "note_historique": "La date exacte peut être modifiée par le Gardien des Légendes.",
+      "difficulte": "À l'exception de « Des chasseurs de trésors experts » et « Apaiser une bête sauvage », toutes les Aventures partagent le même niveau de difficulté.",
+      "public": "Ce livret s'adresse au Gardien des Légendes et ne doit en aucun cas être lu par les joueurs.",
+      "nombre_daventures": 5,
+      "personnages_pretires": "La boîte contient huit Héros prétirés. Au début de la première partie, six seulement sont accessibles : Drogon Sacquet, Paladin Touque, Rorimac Brandebouc, Primula Brandebouc, Esmeralda Touque et Lobelia Sanglebuc.",
+      "personnages_pretires_supplementaires": [
+        "Balin",
+        "Bilbo Sacquet"
+      ],
+      "guide_lecture_personnages": "Le Gardien des Légendes doit laisser aux joueurs le temps de lire leurs feuilles de personnage puis de choisir celui qu'ils souhaitent interpréter.",
+      "mode_campagne": {
+        "premiere_aventure": "Une conspiration complètement timbrée",
+        "derniere_aventure": "Facteurs malgré eux",
+        "derniere_aventure_alternative": "Apaiser une bête sauvage",
+        "ordre_recommande": [
+          "Une conspiration complètement timbrée",
+          "Deuxième aventure au choix",
+          "Troisième aventure au choix",
+          "Facteurs malgré eux",
+          "Apaiser une bête sauvage"
+        ],
+        "ordre_des_deux_aventures_intermediaires": "À la convenance du Gardien des Légendes."
       },
+      "liste_des_aventures": [
+        {
+          "titre": "Une conspiration complètement timbrée",
+          "page": 12
+        },
+        {
+          "titre": "Des chasseurs de trésors experts",
+          "statut": "Deuxième aventure possible"
+        },
+        {
+          "titre": "Une autre aventure",
+          "statut": "Troisième aventure possible"
+        },
+        {
+          "titre": "Facteurs malgré eux",
+          "statut": "Avant-dernière aventure recommandée"
+        },
+        {
+          "titre": "Apaiser une bête sauvage",
+          "statut": "Dernière aventure recommandée"
+        }
+      ],
+      "sources_de_regles": "Les lieux peuvent être situés dans la section géographie du livret La Comté."
+    },
+    "aventures": [
       {
-        "page_pdf": 2,
-        "text": "er\në,\n&\nLA CONSPIRATION\n7*\n‘à LIVRE ROUGE\nme\nà cn\n“4",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 3,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 4,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 5,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 6,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 7,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 8,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 9,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 10,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 11,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 12,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 13,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 14,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 15,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 16,
-        "text": "",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
-      },
-      {
-        "page_pdf": 17,
-        "text": "art\nFES\n4\nQ\n1Y\n#\n1 Er]\nIT\n(er\nL\\ù\nLT\nne\n=\nde\nFa\nKR 4\na\na\nF\nPod\nAh)\na\nEN\n(#\nPT\n+.\nK\nNi py\nSe”\n(ue page mar\nen cé\nput\na ane Ter\nrc\nde\nLea\ner\ndie",
-        "ocr_status": "extrait_automatiquement",
-        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+        "titre": "Une conspiration complètement timbrée",
+        "titre_dorigine": "Une conspiration complètement timbrée",
+        "ordre_campagne": 1,
+        "epoque": "Printemps ou été de l'an 1360 du Comput de la Comté, soit l'an 2960 du Troisième Age.",
+        "lieux": [
+          "Cul-de-Sac",
+          "Grand'Cave",
+          "Maison des Mathoms",
+          "Le Carrefour"
+        ],
+        "objectif": "Retrouver à la Maison des Mathoms la carte de la Comté dessinée par le Vieux Touque.",
+        "resume": "Sacquet le Fou réunit à Cul-de-Sac une cabale d'esprits aventureux qu'il nomme les Conspirateurs du Livre Rouge. Il demande aux Héros de retrouver une carte familiale enfermée dans la Maison des Mathoms, à Grand'Cave.",
+        "informations_joueur": "Bilbo promet une place dans ses mémoires, sa gratitude éternelle ou une belle part.",
+        "mise_en_garde": "Le scénario doit être joué en premier, puisqu'il pose les bases des quatre autres.",
+        "texte_ouverture": "Après un après-midi pluvieux et une longue marche sous un ciel dont les étoiles ont brillé de mille feux, vous arrivez enfin devant la porte verte et ronde de Cul-de-Sac, demeure du célèbre — et original — Bilbo Sacquet.",
+        "premiere_scene": {
+          "lieu": "Cul-de-Sac",
+          "description": "Bilbo accueille les Héros dans son petit salon. Un feu, des pintes de bière fraîche, des friandises, des chaises et fauteuils rembourrés composent une atmosphère chaleureuse.",
+          "objectif_de_bilbo": "Recruter les Héros pour aller voler discrètement la carte du Vieux Touque à la Maison des Mathoms.",
+          "raison_cachee": "Bilbo affirme que la conservatrice ne lui a pas répondu malgré ses lettres et sa proposition de généreuses donations.",
+          "contrainte": "Les Héros doivent éviter le chien de garde des Lenpied et ne pas être vus en compagnie de « Sacquet le Fou », sous peine de ruiner leur réputation.",
+          "recompense": "Une place dans les mémoires de Bilbo, sa gratitude éternelle ou une belle part.",
+          "suivant": "Bilbo offre une nuit et un petit-déjeuner copieux, puis les invités seront libérés après le second petit-déjeuner."
+        },
+        "itineraire": [
+          "Partir vers le nord jusqu'à Par-delà-la-Colline",
+          "Bifurquer vers l'ouest",
+          "Traverser la campagne sur quelques lieues",
+          "Franchir l'Eau à gué",
+          "Emprunter la Route de Lèzeau",
+          "Gagner la Route de l'Est",
+          "Se diriger vers l'ouest jusqu'au Carrefour",
+          "Passer la nuit au Carrefour",
+          "Atteindre Grand'Cave le lendemain"
+        ],
+        "parties": [
+          {
+            "titre": "Première partie : Prendre le large",
+            "objectif": "Se rendre du Carrefour à Grand'Cave par une première balade tranquille à travers la Comté.",
+            "etapes": [
+              {
+                "titre": "Traverser l'Eau",
+                "lieu": "Près de Par-delà-la-Colline",
+                "situation": "L'Eau a gagné en puissance à cause des pluies récentes et le gué indiqué par Bilbo est dangereux.",
+                "tests": [
+                  {
+                    "competence": "ATHLÉTISME",
+                    "condition": "Réussite avec au moins un symbole T",
+                    "effet": "Le Hobbit traverse à la nage avec brio ou aide un compagnon en difficulté."
+                  },
+                  {
+                    "competence": "INSPECTION",
+                    "effet": "Permet de repérer un grand rondin creux sur la berge opposée."
+                  },
+                  {
+                    "competence": "ARTISANAT",
+                    "condition": "Utiliser une corde et un crochet",
+                    "effet": "Ramène le rondin jusqu'à la berge."
+                  },
+                  {
+                    "competence": "ARCS",
+                    "condition": "Tirer une flèche à laquelle est fixée une ligne",
+                    "effet": "Permet d'accrocher et de tirer le rondin."
+                  }
+                ],
+                "alternative": "Envoyer le meilleur nageur récupérer le rondin et le ramener.",
+                "issue": "Qu'ils soient secs ou trempés, les Hobbits parviennent à traverser l'Eau."
+              },
+              {
+                "titre": "Une belle rencontre au Carrefour",
+                "lieu": "Auberge des Randonneurs",
+                "situation": "Les habitants sont polis mais très curieux de voir un groupe de Hobbits aussi bigarré si loin à l'ouest.",
+                "tests": [
+                  {
+                    "competence": "ÉNIGMES",
+                    "objectif": "Éviter les questions sur la nature de l'entreprise sans offenser les habitants.",
+                    "echec": "Les Héros révèlent trop d'informations sur leur association avec « Sacquet le Fou »; les conversations se tarissent."
+                  }
+                ],
+                "hebergement": {
+                  "probleme": "Toutes les chambres sont occupées par des marchands d'herbe à pipe venus de Longoulet.",
+                  "solution": "Baldon Bunce peut accueillir les Héros dans ses écuries.",
+                  "contrepartie": "Les débarrasser d'un grand hibou qui effraie Gertrude, sa vieille mule de labour.",
+                  "recours": "Bunce invite les Héros à manger à l'auberge des Randonneurs avant de les conduire à sa ferme."
+                },
+                "rencontre_avec_le_hibou": {
+                  "tests": [
+                    {
+                      "competence": "COURTOISIE",
+                      "effet": "Informer le hibou qu'il n'y a plus de souris et qu'il dérange la mule. En cas de réussite, l'oiseau s'envole."
+                    },
+                    {
+                      "competence": "PRÉSENCE",
+                      "effet": "Intimider le hibou."
+                    },
+                    {
+                      "competence": "CHASSE",
+                      "effet": "Intimider le hibou."
+                    }
+                  ],
+                  "si_effraye": "Le hibou parle à Gertrude de l'impolitesse des Héros et dit qu'il informera les autres animaux de la Comté.",
+                  "consequence_future": "Les futures interactions avec les animaux de la Comté peuvent être compliquées."
+                },
+                "issue": "Quelques minutes avant le chant du coq, Bunce réveille les personnages et leur souhaite un bon voyage."
+              }
+            ]
+          },
+          {
+            "titre": "Deuxième partie : Les Mathoms de Grand'Cave",
+            "objectif": "Déjouer les Frontaliers, pénétrer dans la Maison des Mathoms, récupérer la carte du Vieux Touque et repartir discrètement.",
+            "arrivee": {
+              "lieu": "Grand'Cave sur les Blancs Hauts",
+              "description": "La ville est un peu plus grande que Hobbitebourg. Elle contient des maisons serrées en bois, en briques et en pierre, ainsi que des trous de Hobbits.",
+              "lieu_important": "La Maison des Mathoms se trouve sur une butte adjacente à l'Hôtel-de-Ville.",
+              "danger": "Des Frontaliers équipés de lanternes et de gourdins patrouillent dans les environs."
+            },
+            "etapes": [
+              {
+                "titre": "Des cambrioleurs à Grand'Cave",
+                "entree": {
+                  "test": {
+                    "competence": "DISCRETION",
+                    "objectif": "Atteindre la Maison des Mathoms sans être repéré.",
+                    "echec": "Ada Fouine, une jeune Frontalière de Petite Cave, interroge les conspirateurs."
+                  },
+                  "test_de_conversation": [
+                    {
+                      "competence": "PERSUASION",
+                      "objectif": "Convaincre Ada que les Héros ne font rien de répréhensible."
+                    },
+                    {
+                      "competence": "ÉNIGMES",
+                      "objectif": "Embrouiller Ada avec de bons mots ou la distraire."
+                    }
+                  ],
+                  "echec_de_conversation": "Ada les questionne en détail puis verrouille la porte de la Maison des Mathoms."
+                },
+                "autres_entrees": [
+                  {
+                    "type": "Toit",
+                    "test": {
+                      "competence": "ATHLÉTISME",
+                      "echec": "Perte de 3 points d'Endurance."
+                    },
+                    "test_multiple": "Si au moins deux Héros échouent à grimper, ils tombent les uns sur les autres et alertent celui qui les attend à l'intérieur.",
+                    "deuxieme_test": "Chaque Héros doit réussir un second test d'ATHLÉTISME pour atterrir sur le sol sans se blesser.",
+                    "note": "Une fenêtre du toit est déverrouillée."
+                  },
+                  {
+                    "type": "Sous-sol",
+                    "description": "Une porte sur le flanc de la colline mène à une salle souterraine étroite remplie de babioles et de toiles d'araignée.",
+                    "danger": "Une troupe de rats craint le gardien du rez-de-chaussée.",
+                    "tests": [
+                      {
+                        "competence": "DISCRETION",
+                        "objectif": "Effrayer les rats sans réveiller le chien.",
+                        "echec": "Les rats se dispersent bruyamment et réveillent le gardien."
+                      },
+                      {
+                        "competence": "DISCRETION",
+                        "objectif": "Déplacer sans bruit une batterie de casseroles et de poêles.",
+                        "echec": "Les ustensiles tombent et réveillent le gardien."
+                      }
+                    ],
+                    "issue": "Une trappe dans le plafond conduit à la Maison des Mathoms."
+                  }
+                ]
+              },
+              {
+                "titre": "Entrer et sortir de la Maison des Mathoms",
+                "salle_principale": "Une enfilade de pièces remplies d'artefacts historiques de la Comté, de livres de généalogie, de bijoux, d'objets anciens et de mathoms.",
+                "gardien": {
+                  "nom": "Fusée",
+                  "espece": "Terrier",
+                  "maitresse": "Malva Lenpied",
+                  "chien_dort": "Si les Héros sont entrés en silence, Fusée dort sous un secrétaire.",
+                  "chien_reveille": "Si les Héros ont fait du bruit, Fusée est réveillé."
+                },
+                "si_chien_dort": {
+                  "test": {
+                    "competence": "INSPECTION",
+                    "nombre_requis": 3,
+                    "double_echec": "Fusée est réveillé.",
+                    "echecs": "Les Héros font trop de bruit."
+                  },
+                  "decouverte": "Après trois tests réussis, les conspirateurs découvrent la carte du Vieux Touque sous une pile de livres de cuisine, en bas d'une bibliothèque."
+                },
+                "si_chien_reveille": {
+                  "test": {
+                    "competence": "COURTOISIE",
+                    "echec": "Fusée aboie et perd l'avantage.",
+                    "reussite": "Fusée se rendort pendant toute la durée de la fouille."
+                  },
+                  "consequence_sans_calmer": "Les aboiements créent la crainte d'être découvert. Chaque Héros perd 1 point d'Espoir.",
+                  "precision": "Les aboiements n'attirent normalement pas d'attention supplémentaire."
+                },
+                "depart": "Après avoir trouvé la carte, les conspirateurs peuvent déverrouiller la porte de l'intérieur et s'échapper.",
+                "departs_discret": "Si Fusée est réveillé, les Héros doivent prendre des précautions pour éviter d'être vus avec un chien qui aboie.",
+                "voler_des_mathoms": "Il est inapproprié pour des Hobbits respectables de dérober d'autres objets dans le musée. Les personnages qui proposent cette idée devraient avoir honte.",
+                "preuves": "À moins que les joueurs aient été explicites, les conspirateurs ont laissé des preuves de la disparition d'un objet.",
+                "diffusion_de_la_nouvelle": "Le lendemain en milieu de matinée, toute Grand'Cave est au courant. Quelques jours plus tard, tout le Quartier Ouest est informé."
+              }
+            ]
+          }
+        ],
+        "epilogue": {
+          "lieu": "Cul-de-Sac",
+          "scene": "Bilbo accueille les conspirateurs souriant et exulte dès qu'ils lui montrent la carte.",
+          "texte_clef": "Vous l'avez trouvée! Merveilleux, tout simplement merveilleux!",
+          "conclusion": "Après le récit de l'affaire, Bilbo prépare un repas et dit qu'il est prêt à se joindre aux Héros pour la prochaine aventure.",
+          "nouveau_personnage_disponible": "Bilbo Sacquet devient disponible pour les joueurs.",
+          "choix": "Chacun des joueurs peut être invité à incarner le cambrioleur vétéran.",
+          "suite": "La campagne peut continuer avec « Des chasseurs de trésors experts »."
+        }
       }
     ]
   },
