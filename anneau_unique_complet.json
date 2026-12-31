@@ -1,0 +1,702 @@
+{
+  "meta": {
+    "title": "L'Anneau Unique - données consolidées",
+    "language": "fr",
+    "schema_version": "1.0",
+    "description": "Regroupement des quatre fichiers JSON sources. Les données et structures d'origine sont conservées; les champs OCR restent indicatifs et peuvent comporter des erreurs.",
+    "sources": [
+      "anneau_unique.json",
+      "arme.json",
+      "aventure.json",
+      "la_comte.json"
+    ]
+  },
+  "regles": {
+    "document": {
+      "title": "Les Règles",
+      "source_file": "anneau unique.pdf",
+      "language": "fr",
+      "format": "PDF scanné",
+      "page_count": 13,
+      "extraction_method": "OCR Tesseract français",
+      "schema_version": "1.0"
+    },
+    "pages": [
+      {
+        "page_pdf": 1,
+        "text": "œ\nFa\nL.\nFR\n.\nbre]\nD:\n/\n‘4\nDue\nà",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 2,
+        "text": "LA\nire\nI XX XX\nD D DES DC D XX\nA\na\nfe\nÉ\nM\n%\nLi\n\"À\n(É\nls\nà\nŸ\nDee\n+2\nST\n*\nLu\nF4\nKi\n2\nDO\n= prROLOG\n1 pod sn\nprit a mel Melon des Math\n2 cote de mere mailles, cadeau\nur Le trésor du Dragon Mas\nà Cut Sac vieux monta\nportés ds se pags, Quant à\ndns sa poche, at à ne\nPar\nRE CES",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 3,
+        "text": "EE\nEr\nEn\nFons\nEt\netre\na\n%\nDen\nEn\nmn pre ni dd\nEire\nnana)\nca\nni\n||\nà\nne",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 4,
+        "text": "ok\ne\nTS\nDDC)\n:Q\nDANS LA COMTÉ\npe\n2\nTK\nDr pre\nper mn,\nDe\n4\nDore repas\nra\nLt pr\nLe aanbdien des Légendes.\nst\nSean es\n_\nFans\nne\nen\nEn\na\nes\nEE\n==\nPo.\npr\nQue\nPro\npa.\nDre\nD\nEF\n=\nre\nRose)\n2\n{|\nper\nRE\n||\nD\nes\nsn res\nme res\nBe\nÉneee\ncs\nPas\nSS\nDE\nConeers\nLes\nel\npres\nCr\nee\nLe\nCr\npret\nnes\nÉcSer\nper\npr\nhe =\nDe\n=\nLE > RR RAS.",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 5,
+        "text": "À Ts Anti\nTE\njen\nS\na\nRÉSOLUTION DES ACTIONS\n+ mue\ne\nms pr nt dt\na\n=\nPorteepteoreoteneer\"tS\n=\nSomme dherets\neee,\na\nME\n4\nEs)\nen\nperes\npr\nÿ\nES\n=\nFine\nSet\n“\nBés de vanne\nvu\nreeEs\nquand\n“ L\nFee\nint\nen\nce\nLan\ndés\n=\nns\neus\nLu\n2\nrates ne\nFe\nRe\n=\nEire\nde\nFat\nRS\nhe\nET\navrc gun cam\npr\nre\npeer\npre\nHarper\nDE ESTT\nHere)\nGE,\nFree\n2\nLe\nLS\n}\n3\n—",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 6,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 7,
+        "text": "Le\nKO 4\nCARACTÉRISTI(\nmer Le for\n1] {\n$\nl\ntres\nŸ\n_£\n:z K\nEr\npate\npins\npe",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 8,
+        "text": "eh\nLk\ndira\nTTL\nFrÈ\n#4\nà\nCOMPÉTENCES COMMUNES\n23m er 6\nCopies\n:s\npas\nanse\nfree\nre\nEr\nes\nTE\n22\ntps erene |\n5\nHE\nTES\nPre\n=\nEs\nsssssces\nAr ok La cran\nne pd rs\nmp\næ\n=\nns\nès\nSE\nee\nLE\nde\nLe\na\nDR\npe\n1\non\npme qu D\npt\nrat\nPre\nve\n\"\nenRae el\npars\nRire.\nSTE\nLan\non a et on\nni\nCrEt eo)\nEn\nRES\nnr\n3\nft\nPEUT\nda DER Re\ner",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 9,
+        "text": "77 TT 1\nEX\nRD DD DD DK DD D D D D XD DT\n_—.\nNi\nEn\nCOMPÉTENCES dE COMBAT\n#3;\npu\ndm pe rm Cp\nDi\ner,\nKo\nBree\nfr\n\\\nà\nif!\nk\n1\nZ\\I\nee\nil\nRS\nLS\n1|\nEr\nreve]\nCr\nTr\nen\nre\nLR\nns\nrn\naraus amount\nss\nmn\nmi\nom\nbre\nee\nLS\neu\nare\ne\naus\nape d\ngp\ntorts\npeer\nrien\npe\nTr\nCS\nss\nss\nré",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 10,
+        "text": "de. PA\non\npu\nNC\nENDURANCE ET ESPOIR\nSA mr\npate per\nPo\nere\nES\nvue\nes\nrase\nee\nLee\nnue te\nen\nD\nà M ed\ntres\n|\nEn\nEr\nErnest\nES\nÉrp omrenter\nos\npee\nä\n;\nmére\nda\nEE\nDee\nTan\nLS\nEE\nEn annee\ncry\nEs\nEx\nee\nnoire\nTEE.\n‘enben\none\nvice\nDm\nER\nDÉS\ner\nRe\n=\npost\n=\n_\nre\nrt\n{|\nEr\nÉTT\nen\n||\nSES AE\nere\nLéa\nner Fr\nEr\nEros\nn\nÿ\n=}\nsécurenen ve besron\npote eens\nPAR\nire\nS\nes\nTu\nDT\n#\npo\nQE\nTa\nht\nne.\nEs\ndi\n<<\nke:\npre es",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 11,
+        "text": "7 7\nDK DC REIN DD x\npd à! 2\nLE RAA DNA\nLETTERTES\nXX DIN MED\nœ\nD\nSr\n<<\n;\nge\n«|\nARTIR\nÀ L'AVENTURE\nLEA\nrise que Les bon lan de age magiciens ts que Gandal ou\nTS\nbons amis es qu lon deviennent eroné quand on s'engage\nee dangereuses ventre ul de a Limit du dé.\nfi\nRÉ\n#1]\nne\n|\nEr\nLet\n{|\n||\nBésoutemenr es averses\nLe\nnoncenos\nde\nEr\nen\nLe\nte\n+\"\nà mnt Sa\nss th a\na\n4 4",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 12,
+        "text": "+\n+\nF\nIA\nDE DL D D DD DD XX XX <\nets\ntes\n+\nCOMBAT\n&]\nse\nSA 3 rt rm mr\npat mar\nEX\n2\ncn tien\n=\naus ronmon\nÉ\nESS\nEn rs red mme\npen\nLseneses\nfs\nÉcrire)\nire\nner\nprier\nvotes mures\nEr\nSLR nt on top meme\nÉrre\nposer\nES\nSR Eee\nETES\nFR\nes\ndv\nFr\n4\nà rosmion\not\nrar\nir\n2\npr\nEE\nfu\nDr\n:\nLo\nrat r\na\n(fl\nFt\nar rapproché\nCrete\nee mn\nà mvxcsunnr\nra\nde\nPorn\nsn\nre\nEen\nee\nsen\n1 dog ob\nCraes\nEee\nDpt\nÀ\n|\nà\nRE\nDES\n(a\nPUS\nee\n4",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 13,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      }
+    ]
+  },
+  "materiel": {
+    "document": "arme.pdf",
+    "langue": "fr",
+    "type": "catalogue de matériel et cartes de jeu",
+    "source_pages": 8,
+    "note_extraction": "Les scans sont photographiques. Les noms visibles ont été relevés ; plusieurs valeurs chiffrées et descriptions des cartes sont trop petites ou floues pour être transcrites avec fiabilité. Les champs non lisibles sont laissés à null ou signalés.",
+    "equipements": {
+      "armes": [
+        {
+          "nom": "Dague",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Bâton",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Épée courte",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Épée",
+          "categorie": "arme",
+          "source_page": 1,
+          "variantes_visibles": [
+            "Épée"
+          ],
+          "statistiques": null
+        },
+        {
+          "nom": "Épée longue",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Lance courte",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Lance",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Grande lance",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Hache",
+          "categorie": "arme",
+          "source_page": 1,
+          "variantes_visibles": [
+            "Hache"
+          ],
+          "statistiques": null
+        },
+        {
+          "nom": "Gourdin",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Hache à long manche",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Grande hache",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Bigot",
+          "categorie": "arme",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Arc",
+          "categorie": "arme",
+          "source_page": 1,
+          "variantes_visibles": [
+            "Arc",
+            "Grand arc"
+          ],
+          "statistiques": null
+        }
+      ],
+      "protections_et_armures": [
+        {
+          "nom": "Chemise en cuir",
+          "categorie": "armure",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Corselet en cuir",
+          "categorie": "armure",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Bouclier",
+          "categorie": "protection",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Grand bouclier",
+          "categorie": "protection",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Chemise de mailles",
+          "categorie": "armure",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Cotte de mailles",
+          "categorie": "armure",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Casque",
+          "categorie": "protection",
+          "source_page": 1,
+          "statistiques": null
+        },
+        {
+          "nom": "Rondache",
+          "categorie": "protection",
+          "source_page": 1,
+          "statistiques": null
+        }
+      ]
+    },
+    "cartes_de_role_et_de_voyage": [
+      {
+        "nom": "Guide",
+        "fonction_visible": "Chargé de toutes les décisions concernant le trajet, le repos et les provisions.",
+        "source_page": 4
+      },
+      {
+        "nom": "Carte de combat : avancée",
+        "source_page": 4,
+        "description": "Carte de combat ; texte fin partiellement illisible."
+      },
+      {
+        "nom": "Carte de combat : exposée",
+        "source_page": 4,
+        "description": "Carte de combat ; texte fin partiellement illisible."
+      }
+    ],
+    "des": {
+      "description": "Photographies de plusieurs dés à faces numérotées ; certaines faces portent des symboles.",
+      "source_page": 3,
+      "nombre_visible_approximatif": 7,
+      "valeurs_completes": null
+    },
+    "cartes_personnages": {
+      "description": "Cartes illustrées de personnages/nains avec nom et texte descriptif au verso.",
+      "source_page": 8,
+      "noms_non_transcrits": "Les textes sont trop petits et orientés de côté sur le scan pour une lecture sûre."
+    },
+    "cartes_et_plans": {
+      "elements": [
+        {
+          "nom": "Carte régionale de la Comté",
+          "source_page": 6
+        },
+        {
+          "nom": "Carte détaillée des quartiers de la Comté",
+          "source_page": 7
+        }
+      ],
+      "source_page": 6
+    }
+  },
+  "aventures": {
+    "document": {
+      "title": "Les Aventures",
+      "source_file": "aventure.pdf",
+      "language": "fr",
+      "format": "PDF scanné",
+      "page_count": 17,
+      "extraction_method": "OCR Tesseract français",
+      "schema_version": "1.0"
+    },
+    "pages": [
+      {
+        "page_pdf": 1,
+        "text": "L'ANNEAU\nUNIQUE\nFAN\nVA\nLES AVENTURES",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 2,
+        "text": "er\në,\n&\nLA CONSPIRATION\n7*\n‘à LIVRE ROUGE\nme\nà cn\n“4",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 3,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 4,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 5,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 6,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 7,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 8,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 9,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 10,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 11,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 12,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 13,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 14,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 15,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 16,
+        "text": "",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      },
+      {
+        "page_pdf": 17,
+        "text": "art\nFES\n4\nQ\n1Y\n#\n1 Er]\nIT\n(er\nL\\ù\nLT\nne\n=\nde\nFa\nKR 4\na\na\nF\nPod\nAh)\na\nEN\n(#\nPT\n+.\nK\nNi py\nSe”\n(ue page mar\nen cé\nput\na ane Ter\nrc\nde\nLea\ner\ndie",
+        "ocr_status": "extrait_automatiquement",
+        "notes": "Document scanné : OCR indicatif, erreurs possibles; vérifier les passages ambigus."
+      }
+    ]
+  },
+  "la_comte": {
+    "document": "la compté.pdf",
+    "titre": "L'Anneau Unique — La Comté",
+    "langue": "fr",
+    "type": "supplément de jeu de rôle : cadre régional, lieux, habitants et tables de rencontres",
+    "source_pages": 24,
+    "note_extraction": "Le document est un scan photographique. Cette structure reprend les titres, noms propres et informations lisibles sur les pages. Les paragraphes narratifs et certaines tables sont trop petits pour être retranscrits intégralement sans risque d'erreur.",
+    "histoire": {
+      "sections": [
+        "Une brève histoire de la Comté",
+        "Familles et culture",
+        "La hobbitterie sous les armes",
+        "Histoire des années de la Comté"
+      ],
+      "evenements_et_reperes": [
+        {
+          "repere": "Fondation de la Comté",
+          "description": "Le texte associe la fondation à Marchon et Blancbon ; date exacte à vérifier sur le scan."
+        },
+        {
+          "repere": "Histoire des années de la Comté",
+          "description": "Chronologie historique présentée sous forme de liste."
+        }
+      ],
+      "themes": [
+        "installation des Hobbits dans la Comté",
+        "familles et traditions hobbits",
+        "organisation et défense locale",
+        "relations avec les régions voisines"
+      ]
+    },
+    "geographie": {
+      "quartiers": [
+        "Quartier Ouest",
+        "Quartier Sud",
+        "Quartier Nord",
+        "Quartier Est"
+      ],
+      "elements_naturels": [
+        "Rivière de la Comté",
+        "Forêt de Bindbole",
+        "Landes du Nord",
+        "Champs Verts",
+        "Collines Vertes",
+        "Route de l'Est",
+        "Route de l'Ouest"
+      ],
+      "cartes": [
+        {
+          "nom": "Carte générale de la Comté",
+          "source_page": 6
+        },
+        {
+          "nom": "Carte des quartiers",
+          "source_page": 7
+        },
+        {
+          "nom": "Carte du Quartier Ouest",
+          "source_page": 8
+        },
+        {
+          "nom": "Carte du Quartier Sud",
+          "source_page": 14
+        },
+        {
+          "nom": "Carte du Quartier Nord",
+          "source_page": 15
+        },
+        {
+          "nom": "Carte du Quartier Est",
+          "source_page": 17
+        }
+      ]
+    },
+    "lieux_et_localites": [
+      {
+        "nom": "Bourg de Toaque",
+        "quartier": "Sud"
+      },
+      {
+        "nom": "Longolet",
+        "quartier": "Sud"
+      },
+      {
+        "nom": "Picoin",
+        "quartier": "Nord"
+      },
+      {
+        "nom": "Rockcreux",
+        "quartier": "Nord"
+      },
+      {
+        "nom": "Oatbarton",
+        "quartier": "Nord"
+      },
+      {
+        "nom": "Long Cleeve",
+        "quartier": "Nord"
+      },
+      {
+        "nom": "Blancs Sillons",
+        "quartier": "Est"
+      },
+      {
+        "nom": "Fondtombe",
+        "quartier": "Est"
+      },
+      {
+        "nom": "Lagrnouillère",
+        "quartier": "Est",
+        "orthographe_a_verifier": true
+      },
+      {
+        "nom": "Hobbitebourg",
+        "quartier": "Ouest"
+      },
+      {
+        "nom": "Cul-de-Sac",
+        "quartier": "Ouest"
+      },
+      {
+        "nom": "Par-delà-la-Colline",
+        "quartier": "Ouest"
+      },
+      {
+        "nom": "Petite Cave",
+        "quartier": "Ouest"
+      },
+      {
+        "nom": "Grand-Cave",
+        "quartier": "Ouest"
+      },
+      {
+        "nom": "La Foire Libre",
+        "quartier": "Ouest"
+      },
+      {
+        "nom": "Troc de l'Aiguille",
+        "quartier": "Sud"
+      },
+      {
+        "nom": "Chart-Renêve",
+        "quartier": "Sud",
+        "orthographe_a_verifier": true
+      },
+      {
+        "nom": "Le Carrefour",
+        "quartier": "Sud"
+      },
+      {
+        "nom": "Blanche Source",
+        "quartier": "Sud"
+      },
+      {
+        "nom": "Au Repos du Passereau",
+        "quartier": "Sud"
+      }
+    ],
+    "personnages_et_groupes": [
+      {
+        "nom": "Marchon",
+        "role": "figure historique liée à la fondation",
+        "source_page": 2
+      },
+      {
+        "nom": "Blancbon",
+        "role": "figure historique liée à la fondation",
+        "source_page": 2
+      },
+      {
+        "nom": "Gandalf le Gris",
+        "role": "personnage décrit dans le supplément",
+        "source_page": 5
+      },
+      {
+        "nom": "Garda Bophin",
+        "role": "personnage associé à une intrigue locale",
+        "source_page": 10
+      },
+      {
+        "nom": "Holfast Gamegie",
+        "role": "habitant/personnage local",
+        "source_page": 10
+      },
+      {
+        "nom": "Maire Pott Piedblanc",
+        "role": "maire",
+        "source_page": 12
+      },
+      {
+        "nom": "Hallas le Halbarad",
+        "role": "capitaine des Rôdeurs en charge de la surveillance",
+        "source_page": 15
+      },
+      {
+        "nom": "Rôdeurs du Nord",
+        "role": "groupe",
+        "source_page": 15
+      },
+      {
+        "nom": "Hobbits",
+        "role": "population principale"
+      },
+      {
+        "nom": "Nains",
+        "role": "population rencontrée dans les tables d'événements"
+      },
+      {
+        "nom": "Elfes",
+        "role": "population rencontrée dans les tables d'événements"
+      }
+    ],
+    "tables_de_jeu": [
+      {
+        "nom": "Table des événements de voyage dans la Comté",
+        "source_page": 7,
+        "colonnes_visibles": [
+          "dé du destin",
+          "événement",
+          "description",
+          "points de fatigue selon la saison"
+        ]
+      },
+      {
+        "nom": "Table des rumeurs de la taverne",
+        "source_page": 9,
+        "colonnes_visibles": [
+          "dé du destin",
+          "résultat",
+          "description"
+        ]
+      },
+      {
+        "nom": "Table des rumeurs sur Gandalf",
+        "source_page": 11,
+        "colonnes_visibles": [
+          "dé du destin",
+          "rumeur"
+        ]
+      },
+      {
+        "nom": "Table des rencontres au carrefour",
+        "source_page": 13,
+        "colonnes_visibles": [
+          "dé du destin",
+          "résultat",
+          "description"
+        ]
+      },
+      {
+        "nom": "Table des rencontres au Repos du Passereau",
+        "source_page": 14,
+        "colonnes_visibles": [
+          "dé du destin",
+          "résultat",
+          "description"
+        ]
+      },
+      {
+        "nom": "Table des rencontres dans les landes du Nord",
+        "source_page": 16,
+        "colonnes_visibles": [
+          "dé du destin",
+          "résultat",
+          "description"
+        ]
+      },
+      {
+        "nom": "Table des rencontres sur la Route de l'Est",
+        "source_page": 18,
+        "colonnes_visibles": [
+          "dé du destin",
+          "résultat",
+          "description"
+        ]
+      }
+    ],
+    "themes_et_activites": [
+      "voyage et fatigue",
+      "rumeurs et rencontres",
+      "auberges et tavernes",
+      "vie quotidienne des Hobbits",
+      "exploration des quartiers",
+      "surveillance et dangers dans les landes"
+    ]
+  }
+}
