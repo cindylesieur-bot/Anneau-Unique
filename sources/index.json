@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "language": "fr",
+  "purpose": "Inventaire des PDF fournis, sans extraction de leur contenu.",
+  "content_extracted": false,
+  "documents": [
+    {
+      "id": "arme",
+      "provided_filename": "arme.pdf",
+      "format": "pdf",
+      "pages": 8,
+      "size_bytes": 4860284,
+      "repository_path": null,
+      "status": "reference_only"
+    },
+    {
+      "id": "la-comte",
+      "provided_filename": "la compté.pdf",
+      "format": "pdf",
+      "pages": 24,
+      "size_bytes": 18336856,
+      "repository_path": null,
+      "status": "reference_only"
+    },
+    {
+      "id": "aventure",
+      "provided_filename": "aventure.pdf",
+      "format": "pdf",
+      "pages": 17,
+      "size_bytes": 12424803,
+      "repository_path": null,
+      "status": "reference_only"
+    },
+    {
+      "id": "anneau-unique",
+      "provided_filename": "anneau unique.pdf",
+      "format": "pdf",
+      "pages": 13,
+      "size_bytes": 9021726,
+      "repository_path": null,
+      "status": "reference_only"
+    }
+  ]
+}
